@@ -1,4 +1,13 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Favoriten,474.0,8.0,DVB-T2,,,18.9,1,2026-12-02,2026-12-02
+Favoriten,522.0,8.0,DVB-T2,,,23.3,1,2026-12-02,2026-12-02
+Favoriten,546.0,8.0,DVB-T2,,,23.3,1,2026-12-02,2026-12-02
+Favoriten,578.0,8.0,DVB-T2,DVB-T2 MUX B2,ATV|PULS 4|ServusTV HD|ATV 2|PULS 24|RTL HD Austria|RTL Austria|ZDFinfo|HGTV,27.6,1,2026-12-02,2026-12-02
+Favoriten,594.0,8.0,DVB-T2,DVB-T2 MUX D2,BR Fernsehen Sued HD|ARTE HD|SAT.1 Gold|RTLplus Austria|ONE HD|PHOENIX HD|ntv Austria|DMAX|NITRO Austria|SUPER RTL Austria,18.0,1,2026-12-02,2026-12-02
+Favoriten,618.0,8.0,DVB-T2,,,18.0,1,2026-12-02,2026-12-02
+Favoriten,634.0,8.0,DVB-T2,DVB-T2 MUX C-W2,ProSiebenMAXX|kabel eins Doku|oe24.TV|WELT|TVP World|Comedy Central.|krone.tv|W24|Okto|Hope TV|LAOLA1.tv|TLC|K-TV,22.1,1,2026-12-02,2026-12-02
+Favoriten,658.0,8.0,DVB-T2,,,22.1,1,2026-12-02,2026-12-02
+Favoriten,682.0,8.0,DVB-T2,DVB-T2 MUX F2,SAT.1 HD|ProSieben HD|PULS 4 HD|VOX HD Austria|NDR|CNN|Nickelodeon|Disney Channel|JOYN Mediathek|PULS 24|Neotion OTA|Kathrein UFT931 OTA,28.6,1,2026-12-02,2026-12-02
 Floridsdorf,578.0,8.0,DVB-T2,,,12.2,1,2026-11-15,2026-11-15
 Floridsdorf,634.0,8.0,DVB-T2,DVB-T2 MUX C-W2,ProSiebenMAXX|kabel eins Doku|oe24.TV|WELT|TVP World|Comedy Central.|krone.tv|W24|Okto|Hope TV|LAOLA1.tv|TLC|K-TV,16.5,1,2026-11-15,2026-11-15
 Floridsdorf,682.0,8.0,DVB-T2,,,16.5,1,2026-11-15,2026-11-15
