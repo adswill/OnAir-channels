@@ -21,8 +21,10 @@ Crawley,586.0,8.0,DVB-T,London,London TV|MBC Group|It Is Written TV|OUTflix Prou
 Edinburgh,474.0,8.0,DVB-T2,,,13.8,1,2026-10-14,2026-10-14
 Edinburgh,522.0,8.0,DVB-T,,,13.1,1,2026-10-14,2026-10-14
 Edinburgh,602.0,8.0,DVB-T,,,13.2,1,2026-10-14,2026-10-14
-Southport,538.0,8.0,DVB-T,,,11.9,1,2026-12-06,2026-12-06
-Southport,554.0,8.0,DVB-T,,service 22080|service 22144|service 22208|service 22226|service 22272|service 22336|service 22400|service 22592|service 22624|service 22656|service 22688|service 22848|service 22880|service 23040|service 23152|service 23184|service 23216|service 23280|service 23680|service 23712|service 23744|service 23904|service 23968|service 24128|service 24448,16.0,1,2026-12-06,2026-12-06
+Southport,538.0,8.0,DVB-T,,,11.9,2,2026-12-06,2026-12-06
+Southport,554.0,8.0,DVB-T,,service 22080|service 22144|service 22208|service 22226|service 22272|service 22336|service 22400|service 22592|service 22624|service 22656|service 22688|service 22848|service 22880|service 23040|service 23152|service 23184|service 23216|service 23280|service 23680|service 23712|service 23744|service 23904|service 23968|service 24128|service 24448,16.0,2,2026-12-06,2026-12-06
+Southport,562.0,8.0,DVB-T,,,15.0,1,2026-12-06,2026-12-06
+Southport,602.0,8.0,DVB-T,,,11.8,1,2026-12-06,2026-12-06
 Walsall,594.0,8.0,DVB-T,West Midlands,Birmingham TV|MBC Group|It Is Written TV|OUTflix Proud|your OLDIES|High Street TV|AL ARABIYA|ASHARQ NEWS|your TV|Nolly Africa|U&DaveJaVu|TLC+1|QUEST+1|Faith TV|your ROCK|your 80s,6.6,1,2026-11-26,2026-11-26
 Walsall,618.0,8.0,DVB-T,,U&Yesterday|Ideal World|Smooth Radio|Great! TV|Jewellery Maker|Shop Unlimited|Great! Christmas|QUEST|GB News|Together TV+1|POP UP|ADULT Section|ADULT Xpanded TV|DMAX|Rewind TV|Together TV IP|HobbyMaker|Great! Mystery|ADULT Babestn|That's TV (UK)|PBS America|TLC|Premier Radio|TalkingPictures TV|Great! Player|Great! TV +1|ADULT2|ADULT4,30.5,2,2026-11-25,2026-11-26
 Walsall,642.0,8.0,DVB-T,West Midlands,U&W|5STAR|5USA|5 +1|QVC|MBC|Blaze|Blaze+1|QVC2|TRUE CRIME|TRUE CRIME XTRA|LEGEND|Sonlife|On Demand 365|Channelbox|Great! Action|TJC|your XMAS|ITV3+1|5ACTION|CNA Originals|GIGS|EuroNews|Trailblazer|Odyssey TV|Ketchup TV|U&Drama|Ketchup Too|Music & Memories|ROK|Revelation TV|Alaraby Network|POP|Al Jazeera English|Tiny Pop|Al Jazeera Arabic|Global Arabic +|NHK WORLD|Newsmax|Amazing Facts|New Media TV|Together TV|FRANCE 24|Nosey|Shop On TV|Purpose Media,30.0,2,2026-11-25,2026-11-26
