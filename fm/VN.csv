@@ -1,0 +1,10 @@
+city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Ho Chi Minh City,87.7,0.2,FM,,,34.8,1,2026-12-07,2026-12-07
+Ho Chi Minh City,91.0,0.2,FM,,,32.3,1,2026-12-07,2026-12-07
+Ho Chi Minh City,92.5,0.2,FM,,,23.1,1,2026-12-07,2026-12-07
+Ho Chi Minh City,95.6,0.2,FM,,,27.8,1,2026-12-07,2026-12-07
+Ho Chi Minh City,96.5,0.2,FM,,,26.6,1,2026-12-07,2026-12-07
+Ho Chi Minh City,97.5,0.2,FM,,,36.8,1,2026-12-07,2026-12-07
+Ho Chi Minh City,99.9,0.2,FM,,,28.9,1,2026-12-07,2026-12-07
+Ho Chi Minh City,101.0,0.2,FM,,,20.9,1,2026-12-07,2026-12-07
+Ho Chi Minh City,101.5,0.2,FM,,,38.8,1,2026-12-07,2026-12-07
