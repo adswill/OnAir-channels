@@ -1,4 +1,7 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Brno,183.648,1.536,DAB,CRA DAB+ CZ,Radio Impuls|EVROPA 2|FREKVENCE 1|Signal Radio|Radio 1|Radio Spin|RADIO BONTON|RockZone|Radio Beat|Country Radio|Radio Kiss|Cesky Impuls|GOLD Impuls|Fajn Radio|Oldies radio|HELAX|RockRadio Stage,7.6,1,2026-12-09,2026-12-09
+Brno,192.352,1.536,DAB,CRA DAB+ CZ,Radio Impuls|EVROPA 2|FREKVENCE 1|Signal Radio|Radio 1|Radio Spin|RADIO BONTON|RockZone|Radio Beat|Country Radio|Radio Kiss|Cesky Impuls|GOLD Impuls|Fajn Radio|Oldies radio|HELAX|RockRadio Stage,7.2,1,2026-12-09,2026-12-09
+Brno,195.936,1.536,DAB,CRA DAB+ CZ,Radio Impuls|EVROPA 2|FREKVENCE 1|Signal Radio|Radio 1|Radio Spin|RADIO BONTON|RockZone|Radio Beat|Country Radio|Radio Kiss|Cesky Impuls|GOLD Impuls|Fajn Radio|Oldies radio|HELAX|RockRadio Stage,7.0,1,2026-12-09,2026-12-09
 Havlíčkův Brod,183.648,1.536,DAB,FIERA,ZUN radio|SeeJay Radio|WorldRadio|ENERGIC|Slow Down Radio|Šlágr Rádio|EDU Radio,12.1,1,2026-11-10,2026-11-10
 Havlíčkův Brod,185.36,1.536,DAB,DAB+ BS2,CAS ROCK|!!!FRESH radio|>>CAS<<|ZUN radio|ENERGIC|ASTRA Radio|Šlágr Rádio,12.0,1,2026-11-10,2026-11-10
 Havlíčkův Brod,190.64,1.536,DAB,CRA DAB+ CZ,Radio Impuls|EVROPA 2|FREKVENCE 1|Signal Radio|Radio 1|Radio Spin|RADIO BONTON|RockZone|Radio Beat|Country Radio|Radio Kiss|Cesky Impuls|GOLD Impuls|Fajn Radio|Oldies radio|HELAX|RockRadio Stage,19.1,1,2026-11-10,2026-11-10
