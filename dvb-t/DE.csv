@@ -1,9 +1,10 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
-Berlin,506.0,8.0,DVB-T2,,,7.8,2,2026-10-23,2026-11-01
-Berlin,522.0,8.0,DVB-T2,,,-4.8,1,2026-11-01,2026-11-01
+Berlin,506.0,8.0,DVB-T2,rbb Berlin-Brandenburg 1,Das Erste HD|tagesschau24 HD|MDR Sachsen HD|NDR FS NDS HD|rbb Berlin HD|rbb Brandenburg HD|SWR BW HD,19.9,3,2026-10-23,2026-12-13
+Berlin,522.0,8.0,DVB-T2,MEDIA BROADCAST,RTL HD National|VOX HD|SUPER RTL HD|RTLZWEI HD|ntv HD|NITRO HD|RTLup HD,21.0,2,2026-11-01,2026-12-13
 Berlin,554.0,8.0,DVB-T2,,,-4.8,1,2026-11-01,2026-11-01
-Berlin,626.0,8.0,DVB-T2,,,-2.5,1,2026-11-01,2026-11-01
-Berlin,642.0,8.0,DVB-T2,,,-4.9,1,2026-11-01,2026-11-01
+Berlin,570.0,8.0,DVB-T2,ZDF,ZDF HD|ZDFinfo HD|zdf_neo HD|3sat HD|KiKA HD,19.3,1,2026-12-13,2026-12-13
+Berlin,626.0,8.0,DVB-T2,rbb Berlin-Brandenburg 2,arte HD|phoenix HD|ONE HD|BR Fernsehen HD|hr-fernsehen HD|WDR HD Köln|arte Mediathek (Internet)|ARD alpha HD (Internet)|rbb24 Inforadio (Internet)|radio3 (Internet)|Antenne Brandenburg (Internet)|rbb 88.8 (Internet)|radioeins (Internet)|Fritz (Internet)|RBB Mediathek (Internet)|SR Fernsehen HD (Internet)|SWR BW HD (Internet)|SWR RLP HD (Internet)|COSMO (Internet),11.6,2,2026-11-01,2026-12-13
+Berlin,642.0,8.0,DVB-T2,,DISNEY TV HD|WELT HD|DMAX HD|EUROSPORT 1 HD|NICK HD|Handystar TV HD|QVC HD|HSE24 HD|Bibel TV HD|QVC 2 HD|VOXup HD|ssu,8.5,2,2026-11-01,2026-12-13
 Dresden,538.0,8.0,DVB-T2,,SAT.1 HD|ProSieben HD|kabel eins HD|SIXX HD|Pro7 MAXX HD|SAT.1 Gold HD|Sport1 HD,16.9,1,2026-10-24,2026-10-24
 Dresden,674.0,8.0,DVB-T2,,RTL HD National|VOX HD|SUPER RTL HD|RTLZWEI HD|ntv HD|NITRO HD|RTLup HD,20.1,1,2026-10-24,2026-10-24
 Freiburg,474.0,8.0,DVB-T,,,5.4,1,2026-11-14,2026-11-14
