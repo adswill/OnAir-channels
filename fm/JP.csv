@@ -1,2 +1,4 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
 Iwakuni,92.3,0.2,FM,,,44.1,1,2026-12-17,2026-12-17
+Wako,90.5,0.2,FM,,,37.6,1,2026-12-18,2026-12-18
+Wako,93.0,0.2,FM,,,38.9,1,2026-12-18,2026-12-18
