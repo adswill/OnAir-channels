@@ -1,4 +1,7 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Antwerp,215.072,1.536,DAB,DAB+ Vlaanderen,JOE 80s & 90s|JOE Christmas|JOE Easy|Q-Foute Radio|N R J|Willy Class X,8.5,1,2026-12-18,2026-12-18
+Antwerp,216.928,1.536,DAB,DAB+ nationaal,TOP|STADSRADIO VL|Qmusic|NOSTALGIE PLUS|BBC WORLDSERVICE|Q-Maximum Hits|JOE Gold|TOMORROWLAND OWR|Willy|MENTpop|Libelle Radio|JOE|Radio Maria|NOSTALGIE BELGIE,9.0,1,2026-12-18,2026-12-18
+Antwerp,223.936,1.536,DAB,DAB+ VRT,VRT Radio 1|VRT Klara|VRT StuBru|VRT MNM|VRT Continuo|VRT Radio Bene|VRT De Tijdloze|VRT NWS|VRT MNM Hits|VRT Radio2 Vl-Br|VRT Radio2 Ant|VRT Radio2 Lim|VRT Radio2 W-Vl|VRT Radio2 O-Vl|TPEG,13.4,1,2026-12-18,2026-12-18
 Brussels,187.072,1.536,DAB,BXL-BW 2,Fun Radio|Musiq3|Tipik|TARMAC|BRF 1|BRF-DLF|Antipode|NRJ+|Nostalgie+|Contact MAX|LN RADIO|EPG 8,18.8,1,2026-11-11,2026-11-11
 Brussels,222.064,1.536,DAB,BXL-BW 1,Radio Contact|La 1ère|Classic 21|Viva +|bel RTL|Nostalgie|NRJ Belgique|Sud Radio BE|BX1|Viva BWallon|Viva Sport BW|Viva Bruxelles|Viva Sport Bxl|EPG 7|TPEG BeMobile,15.0,1,2026-11-11,2026-11-11
 Brussels,223.936,1.536,DAB,DAB+ VRT,VRT Radio 1|VRT Klara|VRT StuBru|VRT MNM|VRT Continuo|VRT Radio Bene|VRT De Tijdloze|VRT NWS|VRT MNM Hits|VRT Radio2 Vl-Br|VRT Radio2 Ant|VRT Radio2 Lim|VRT Radio2 W-Vl|VRT Radio2 O-Vl|TPEG,8.0,1,2026-11-11,2026-11-11
