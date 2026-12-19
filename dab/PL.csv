@@ -1,4 +1,5 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Białystok,178.352,1.536,DAB,Polskie Radio,PR Jedynka|PR Dwójka|Polskie Radio 24|PR Trójka|Radio Kierowców|PR dla UKRAINY|Chopin|PR Dzieciom|Radio Poland|PR Czwórka|PR Bialystok|EPG,9.2,1,2026-12-19,2026-12-19
 Bydgoszcz,216.928,1.536,DAB,Polskie Radio,PR Jedynka|PR Dwójka|Polskie Radio 24|PR Trójka|Radio Kierowców|PR dla UKRAINY|Chopin|PR Dzieciom|Radio Poland|PR Czwórka|Radio PIK|EPG,15.5,1,2026-10-15,2026-10-15
 Gdańsk,176.64,1.536,DAB,Polskie Radio,PR Jedynka|PR Dwójka|Polskie Radio 24|PR Trójka|Radio Kierowców|PR dla UKRAINY|Chopin|PR Dzieciom|Radio Poland|PR Czwórka|Radio Gdańsk|R Gdańsk REGIONY|EPG,8.0,1,2026-12-18,2026-12-18
 Gdańsk,178.352,1.536,DAB,DABCAST Gdańsk,Radio JASNA GÓRA|Radio NORDA FM|Radio MARYJA|RMF24|Eska ROCK|Radio KASZEBE|Radio Yanosik|R. Niepokalanów|Muzyczne Radio|WEEKENDFM|Radio B PODRÓŻ|SPI,6.9,1,2026-12-18,2026-12-18
