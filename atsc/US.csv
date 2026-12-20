@@ -51,12 +51,15 @@ Grand Rapids,521.0,6.0,ATSC,,,11.0,1,2026-10-17,2026-10-17
 Grand Rapids,563.0,6.0,ATSC,,WUHQ-LD|ESPANOL|WUHQ-3,23.0,1,2026-10-17,2026-10-17
 Hilo,605.0,6.0,ATSC,,KMEB-HD|KMEB-SD,20.7,1,2026-10-09,2026-10-09
 Indianapolis,539.0,6.0,ATSC,,,10.0,1,2026-10-13,2026-10-13
-Libertyville,503.0,6.0,ATSC,,,13.9,1,2026-12-20,2026-12-20
+Libertyville,503.0,6.0,ATSC,,CBS2-HD|WGN CW|ANTENNA|GRIT|REWIND|Outlaw,13.9,2,2026-12-20,2026-12-20
 Libertyville,515.0,6.0,ATSC,,,6.8,1,2026-12-20,2026-12-20
-Libertyville,521.0,6.0,ATSC,,,9.2,1,2026-12-20,2026-12-20
-Libertyville,527.0,6.0,ATSC,,service 3|service 4|service 5|service 6|service 7|service 8|service 9|service 10,12.1,1,2026-12-20,2026-12-20
-Libertyville,539.0,6.0,ATSC,,,11.5,1,2026-12-20,2026-12-20
-Libertyville,599.0,6.0,ATSC,,StartTV|Comet|WGBO-DT|MVSGLD|GREAT|CRIME|GRIT,15.9,1,2026-12-20,2026-12-20
+Libertyville,521.0,6.0,ATSC,,,9.2,2,2026-12-20,2026-12-20
+Libertyville,527.0,6.0,ATSC,,service 3|service 4|service 5|service 6|service 7|service 8|service 9|service 10|The U|U Too|MeTV|HEROES|STORY|CATCHY|TOONS|WEST,12.1,2,2026-12-20,2026-12-20
+Libertyville,533.0,6.0,ATSC,,,5.3,1,2026-12-20,2026-12-20
+Libertyville,539.0,6.0,ATSC,,,15.9,2,2026-12-20,2026-12-20
+Libertyville,587.0,6.0,ATSC,,,10.8,1,2026-12-20,2026-12-20
+Libertyville,593.0,6.0,ATSC,,,12.3,1,2026-12-20,2026-12-20
+Libertyville,599.0,6.0,ATSC,,StartTV|Comet|WGBO-DT|MVSGLD|GREAT|CRIME|GRIT,17.4,2,2026-12-20,2026-12-20
 "Middletown, New York",177.0,6.0,ATSC,,WABC-7|LOCLish|Charge|HSN|PIX11,18.8,1,2026-10-13,2026-10-13
 "Middletown, New York",183.0,6.0,ATSC,,,0.7,1,2026-10-13,2026-10-13
 "Middletown, New York",189.0,6.0,ATSC,,,4.9,1,2026-10-13,2026-10-13
