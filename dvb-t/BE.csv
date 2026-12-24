@@ -1,0 +1,8 @@
+city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Antwerp,514.0,8.0,DVB-T2,,,2.9,1,2026-12-24,2026-12-24
+Antwerp,522.0,8.0,DVB-T2,,,0.6,1,2026-12-24,2026-12-24
+Antwerp,530.0,8.0,DVB-T2,,,3.9,1,2026-12-24,2026-12-24
+Antwerp,554.0,8.0,DVB-T2,,,4.4,1,2026-12-24,2026-12-24
+Antwerp,570.0,8.0,DVB-T2,,,6.1,1,2026-12-24,2026-12-24
+Antwerp,586.0,8.0,DVB-T2,,,-0.1,1,2026-12-24,2026-12-24
+Antwerp,642.0,8.0,DVB-T2,,,5.0,1,2026-12-24,2026-12-24
