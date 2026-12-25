@@ -1,4 +1,14 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Frauenfeld,88.0,0.2,FM,ONAIR FM,,52.4,1,2026-12-25,2026-12-25
+Frauenfeld,90.0,0.2,FM,ONAIR FM,,51.9,1,2026-12-25,2026-12-25
+Frauenfeld,92.0,0.2,FM,ONAIR FM,,52.4,1,2026-12-25,2026-12-25
+Frauenfeld,94.0,0.2,FM,ONAIR FM,,52.4,1,2026-12-25,2026-12-25
+Frauenfeld,96.0,0.2,FM,ONAIR FM,,52.2,1,2026-12-25,2026-12-25
+Frauenfeld,98.0,0.2,FM,ONAIR FM,,51.9,1,2026-12-25,2026-12-25
+Frauenfeld,100.0,0.2,FM,ONAIR FM,,51.9,1,2026-12-25,2026-12-25
+Frauenfeld,102.0,0.2,FM,ONAIR FM,,52.2,1,2026-12-25,2026-12-25
+Frauenfeld,104.0,0.2,FM,ONAIR FM,,51.9,1,2026-12-25,2026-12-25
+Frauenfeld,106.0,0.2,FM,ONAIR FM,,52.3,1,2026-12-25,2026-12-25
 Neuchâtel,87.6,0.2,FM,,,39.7,1,2026-10-15,2026-10-15
 Neuchâtel,88.8,0.2,FM,,,49.2,1,2026-10-15,2026-10-15
 Neuchâtel,89.4,0.2,FM,l,,44.4,1,2026-10-15,2026-10-15
