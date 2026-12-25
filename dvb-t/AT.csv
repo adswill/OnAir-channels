@@ -1,4 +1,15 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Baden,474.0,8.0,DVB-T2,,,3.5,1,2026-12-25,2026-12-25
+Baden,498.0,8.0,DVB-T2,,service 14101|service 14102|service 14103|service 14104|service 14105|service 14106|service 14107|service 14108|service 14109|service 14110|service 14111|service 14112|service 14113|service 14114|service 14115|service 14116|service 14121,3.7,1,2026-12-25,2026-12-25
+Baden,522.0,8.0,DVB-T2,Plustelka,JOJ HD|Prima SK|Markiza HD|Doma|Dajto HD|Jojko|NGC HEVC|Prima Cool SK|Sport 1 SK HD HEVC|Viasat Explore|Viasat History|Viasat Nature|Minimax|AMC HD|Senzi|Markiza Klasik HEVC|Markiza Krimi HEVC|VIXEN HEVC,25.4,1,2026-12-25,2026-12-25
+Baden,546.0,8.0,DVB-T2,DVB-T2 MUX E2,kabel eins|sixx|ZDF HD|Das Erste HD|ZDFneo HD|RTLZWEI Austria|Eurosport 1|Sport 1|Playboy TV|KiKA|Service 14711|Service 14712,10.5,1,2026-12-25,2026-12-25
+Baden,578.0,8.0,DVB-T2,,ATV|PULS 4|ServusTV HD|RTL HD Austria|PULS 24|ZDFinfo|HGTV|ATV 2|RTL Austria,6.6,1,2026-12-25,2026-12-25
+Baden,594.0,8.0,DVB-T2,,ARTE HD|BR Fernsehen Sued HD|NITRO Austria|SUPER RTL Austria|SAT.1 Gold|DMAX|PHOENIX HD|ntv Austria|ONE HD|RTLplus Austria,9.3,1,2026-12-25,2026-12-25
+Baden,602.0,8.0,DVB-T2,Towercom,4ka Infokanal|JOJ Plus|Sport 2 HD HEVC|JOJ KRIMI|TA3 HD|Eurosport 1 HD|Eurosport 2 HD|Kanal 1 HD|Film+ HD|RIK|Nickelodeon|Prima LOVE SK HD|Slagr Original,10.5,1,2026-12-25,2026-12-25
+Baden,618.0,8.0,DVB-T2,Towercom,JOJ 24 HD|JOJ Cinema HD HEVC|JOJ KRIMI HD HEVC|JOJ Plus HD HEVC|TV LUX HD|CT 1 HD|CT 2 HD|JOJ Sport HD HEVC|JOJ Svet HEVC|JOJ Sport2 HD HEVC|MusicBox Classic HD HEVC|Service 2,22.4,1,2026-12-25,2026-12-25
+Baden,634.0,8.0,DVB-T2,DVB-T2 MUX C-W2,ProSiebenMAXX|kabel eins Doku|oe24.TV|WELT|TVP World|Comedy Central.|krone.tv|W24|Okto|Hope TV|LAOLA1.tv|TLC|K-TV,7.6,1,2026-12-25,2026-12-25
+Baden,658.0,8.0,DVB-T2,Towercom,Dvojka HD|Jednotka HD|STVR 24 HD|STVR Sport HD|Service 3|Service 4|Service 5,21.9,1,2026-12-25,2026-12-25
+Baden,682.0,8.0,DVB-T2,DVB-T2 MUX F2,SAT.1 HD|ProSieben HD|PULS 4 HD|VOX HD Austria|NDR|CNN|Nickelodeon|Disney Channel|JOYN Mediathek|PULS 24|Neotion OTA|Kathrein UFT931 OTA,5.0,1,2026-12-25,2026-12-25
 Favoriten,474.0,8.0,DVB-T2,,,18.9,1,2026-12-02,2026-12-02
 Favoriten,522.0,8.0,DVB-T2,,,23.3,1,2026-12-02,2026-12-02
 Favoriten,546.0,8.0,DVB-T2,,,23.3,1,2026-12-02,2026-12-02
