@@ -60,9 +60,17 @@ Nantes,490.0,8.0,DVB-T,,service 515|service 516|service 517|service 518|service 
 Nantes,562.0,8.0,DVB-T,,TF1 Séries Films|L'Equipe|RMC LIFE|RMC Découverte|RMC STORY,18.7,1,2026-11-15,2026-11-15
 Nantes,666.0,8.0,DVB-T,F,France 5|M6|Arte|W9|6ter|PARIS PREMIERE|Arte.Tv,20.1,1,2026-11-15,2026-11-15
 Nantes,682.0,8.0,DVB-T,F,France 2|F3 Pays de la Loire|France 4|franceinfo:|Telenantes,20.1,1,2026-11-15,2026-11-15
-Strasbourg,482.0,8.0,DVB-T,F,France 5|M6|Arte|W9|6ter|PARIS PREMIERE|Arte.Tv,19.1,2,2026-12-22,2026-12-26
-Strasbourg,506.0,8.0,DVB-T,,,16.0,2,2026-12-22,2026-12-26
-Strasbourg,514.0,8.0,DVB-T,F,Gulli|BFM TV|CNEWS|CSTAR|T18|NOVO19,19.2,2,2026-12-22,2026-12-26
+Strasbourg,482.0,8.0,DVB-T,F,France 5|M6|Arte|W9|6ter|PARIS PREMIERE|Arte.Tv|service 1025|service 1026|service 1031|service 1045|service 1046|service 1047|service 1050,19.1,3,2026-12-22,2026-12-26
+Strasbourg,506.0,8.0,DVB-T,,TF1|TMC|TFX|LCP|LCI,22.2,3,2026-12-22,2026-12-26
+Strasbourg,514.0,8.0,DVB-T,F,Gulli|BFM TV|CNEWS|CSTAR|T18|NOVO19,29.3,3,2026-12-22,2026-12-26
+Strasbourg,538.0,8.0,DVB-T2,,service 16896|service 16897|service 16898|service 16899|service 16900|service 16901|service 16902,13.0,1,2026-12-26,2026-12-26
+Strasbourg,570.0,8.0,DVB-T2,ZDF,ZDF HD|ZDFinfo HD|zdf_neo HD|3sat HD|KiKA HD,7.1,1,2026-12-26,2026-12-26
+Strasbourg,586.0,8.0,DVB-T2,,service 16897|service 16898|service 16899|service 16900|service 16901|service 16902|service 16909,13.2,1,2026-12-26,2026-12-26
+Strasbourg,594.0,8.0,DVB-T2,,,13.2,1,2026-12-26,2026-12-26
+Strasbourg,618.0,8.0,DVB-T2,SWR regional,service 802|service 833|service 993|service 994|service 1030,9.6,1,2026-12-26,2026-12-26
+Strasbourg,642.0,8.0,DVB-T2,,,10.3,1,2026-12-26,2026-12-26
+Strasbourg,650.0,8.0,DVB-T,,,11.1,1,2026-12-26,2026-12-26
+Strasbourg,690.0,8.0,DVB-T,F,France 2|F3 Alsace|France 4|franceinfo:|BFM ALSACE,29.3,1,2026-12-26,2026-12-26
 Toulouse,474.0,8.0,DVB-T,,,-3.1,1,2026-12-13,2026-12-13
 Toulouse,538.0,8.0,DVB-T2,,,2.5,1,2026-12-13,2026-12-13
 Toulouse,562.0,8.0,DVB-T,,,11.9,1,2026-12-13,2026-12-13
