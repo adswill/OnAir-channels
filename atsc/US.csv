@@ -1,4 +1,8 @@
 city,freq_mhz,bw_mhz,standard,network,services,snr_db,reports,first_seen,last_seen
+Atlantic City,515.0,6.0,ATSC,,,14.4,1,2026-12-27,2026-12-27
+Atlantic City,527.0,6.0,ATSC,,service 3|service 4|service 5|service 6,15.5,1,2026-12-27,2026-12-27
+Atlantic City,551.0,6.0,ATSC,,,8.2,1,2026-12-27,2026-12-27
+Atlantic City,605.0,6.0,ATSC,,,11.3,1,2026-12-27,2026-12-27
 Bradenton,491.0,6.0,ATSC,,,12.5,1,2026-10-18,2026-10-18
 Bradenton,497.0,6.0,ATSC,,,12.7,1,2026-10-18,2026-10-18
 Bradenton,503.0,6.0,ATSC,,,12.1,1,2026-10-18,2026-10-18
